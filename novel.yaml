@@ -1,0 +1,14 @@
+# 作品情報
+title: サンプル小説
+author: サンプル作者
+description: |
+  動作確認用のサンプルです。
+
+status: 連載中
+
+# エピソード一覧
+episodes:
+  - title: 第一話
+    filename: 001.txt
+  - title: 第二話
+    filename: 002.txt
